@@ -1,0 +1,6 @@
+{
+  "name": "নিরাপদ লক — প্যাটার্নলক",
+  "description": "Android 9 (Pie) উপযোগী নিরাপদ প্যাটার্ন লক অ্যাপ। সরাসরি মোবাইলে ইনস্টল করুন এবং সম্পূর্ণ Android 9 APK প্রজেক্ট (.zip) ডাউনলোড করুন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

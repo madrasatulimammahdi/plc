@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F1419"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" stroke="#1E293B" stroke-width="6"/>
+  <!-- Connecting Pattern Stroke: 0 -> 1 -> 4 -> 7 -> 8 -->
+  <path d="M156 156 L256 156 L256 256 L256 356 L356 356" stroke="#2DD4BF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Unselected Nodes -->
+  <circle cx="356" cy="156" r="18" fill="#475569"/>
+  <circle cx="156" cy="256" r="18" fill="#475569"/>
+  <circle cx="356" cy="256" r="18" fill="#475569"/>
+  <circle cx="156" cy="356" r="18" fill="#475569"/>
+  <!-- Active Nodes -->
+  <circle cx="156" cy="156" r="34" fill="#0F1419" stroke="#2DD4BF" stroke-width="8"/>
+  <circle cx="156" cy="156" r="14" fill="#2DD4BF"/>
+  <circle cx="256" cy="156" r="30" fill="#0F1419" stroke="#2DD4BF" stroke-width="7"/>
+  <circle cx="256" cy="156" r="12" fill="#2DD4BF"/>
+  <circle cx="256" cy="256" r="30" fill="#0F1419" stroke="#2DD4BF" stroke-width="7"/>
+  <circle cx="256" cy="256" r="12" fill="#2DD4BF"/>
+  <circle cx="256" cy="356" r="30" fill="#0F1419" stroke="#2DD4BF" stroke-width="7"/>
+  <circle cx="256" cy="356" r="12" fill="#2DD4BF"/>
+  <circle cx="356" cy="356" r="34" fill="#0F1419" stroke="#2DD4BF" stroke-width="8"/>
+  <circle cx="356" cy="356" r="14" fill="#2DD4BF"/>
+</svg>
